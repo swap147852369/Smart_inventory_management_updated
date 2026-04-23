@@ -1,0 +1,185 @@
+/* ── Global ─────────────────────────────────────────── */
+body { background: #f0f2f5; font-family: 'Segoe UI', sans-serif; }
+
+.navbar-brand { letter-spacing: 1px; }
+.nav-link.active { background: rgba(255,255,255,.15); border-radius: 6px; }
+
+/* ── Cards ───────────────────────────────────────────── */
+.stat-card {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+  transition: transform .2s;
+}
+.stat-card:hover { transform: translateY(-3px); }
+.stat-card .icon-wrap {
+  width: 52px; height: 52px;
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem;
+}
+
+/* ── Tables ──────────────────────────────────────────── */
+.table-card {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+  overflow: hidden;
+}
+.table thead th {
+  background: #1e293b;
+  color: #f8fafc;
+  font-weight: 600;
+  font-size: .82rem;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  border: none;
+}
+.table tbody tr:hover { background: #f1f5f9; }
+.table td, .table th { vertical-align: middle; }
+
+/* ── Section title ───────────────────────────────────── */
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1e293b;
+  border-left: 4px solid #f59e0b;
+  padding-left: 12px;
+  margin-bottom: 1.2rem;
+}
+
+/* ── PO Preview box ──────────────────────────────────── */
+#po-preview-card {
+  border: 2px dashed #6366f1;
+  border-radius: 14px;
+  background: #f8f7ff;
+}
+
+/* ── Alert badges ────────────────────────────────────── */
+.alert-pill {
+  border-radius: 50px;
+  font-size: .78rem;
+  font-weight: 600;
+  padding: 4px 12px;
+}
+
+/* ── Chart containers ────────────────────────────────── */
+.chart-card {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+  padding: 20px;
+  background: #fff;
+}
+
+/* ── Status badges ───────────────────────────────────── */
+.badge-ordered   { background:#3b82f6; }
+.badge-partial   { background:#f59e0b; }
+.badge-pending   { background:#8b5cf6; }
+.badge-received  { background:#10b981; }
+.badge-intransit { background:#0ea5e9; }
+
+/* ── Form panels ─────────────────────────────────────── */
+.form-panel {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+  padding: 24px;
+}
+
+/* ── Simulation table ────────────────────────────────── */
+.sim-row-critical { background: #fee2e2 !important; }
+.sim-row-warn     { background: #fef9c3 !important; }
+.sim-row-ok       { background: #dcfce7 !important; }
+
+/* ── Spinner overlay ─────────────────────────────────── */
+.spinner-overlay {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 200px;
+}
+
+/* ── Scrollable table wrapper ────────────────────────── */
+.table-scroll { overflow-x: auto; }
+
+/* Materials alert card */
+.materials-alert-card {
+  background: linear-gradient(180deg, #fff1f2 0%, #ffe4e6 100%);
+  border: 1px solid #f1aeb5;
+  border-left: 5px solid #b42318;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+  padding: 18px 20px;
+}
+
+.materials-alert-card-safe {
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+  border-color: #cbd5e1;
+  border-left-color: #64748b;
+}
+
+.materials-alert-title {
+  color: #7f1d1d;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+
+.materials-alert-subtitle,
+.materials-alert-message {
+  color: #7a2830;
+  font-size: .88rem;
+  margin-top: 4px;
+}
+
+.materials-alert-card-safe .materials-alert-title,
+.materials-alert-card-safe .materials-alert-message {
+  color: #334155;
+}
+
+.materials-alert-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  margin-top: 16px;
+}
+
+.materials-alert-metric {
+  background: rgba(255,255,255,.75);
+  border: 1px solid rgba(127, 29, 29, .12);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.materials-alert-label {
+  color: #7a2830;
+  display: block;
+  font-size: .74rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.materials-alert-metric strong {
+  color: #1f2937;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.materials-alert-severity {
+  border-radius: 999px;
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  padding: 6px 12px;
+}
+
+.materials-alert-severity-critical {
+  background: #b42318;
+  color: #fff;
+}
+
+.materials-alert-severity-low {
+  background: #f59e0b;
+  color: #1f2937;
+}
